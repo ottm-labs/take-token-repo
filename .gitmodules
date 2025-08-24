@@ -1,0 +1,9 @@
+[submodule "bsc/lib/forge-std"]
+	path = bsc/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "bsc/lib/openzeppelin-contracts"]
+	path = bsc/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "bsc/lib/openzeppelin-contracts-upgradeable"]
+	path = bsc/lib/openzeppelin-contracts-upgradeable
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable
